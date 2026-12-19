@@ -1,0 +1,6 @@
+# Netscape HTTP Cookie File
+# Written by HTTrack Website Copier
+breakdancelibrary.com	FALSE	/real-estate	FALSE	0	breakdance_view_count	1
+breakdancelibrary.com	FALSE	/real-estate	FALSE	0	breakdance_session_count	1
+breakdancelibrary.com	FALSE	/real-estate	FALSE	0	breakdance_last_session_id	idfndd501fldbj9hf6at0cgb2m
+breakdancelibrary.com	FALSE	/	FALSE	0	PHPSESSID	idfndd501fldbj9hf6at0cgb2m
